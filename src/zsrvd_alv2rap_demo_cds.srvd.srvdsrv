@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition for ALV2RAP'
+define service zsrvd_alv2rap_demo_cds {
+  expose zc_alv2rap_demo_cds;
+}
